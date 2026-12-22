@@ -131,8 +131,8 @@ Errors share one shape: `{ "error": { "code", "message", "fields"? } }`.
 2. **Seed:** put the Atlas URI in `.env.local` and run `npm run seed`.
 3. **Vercel:** import the GitHub repository and add every environment variable above **before the first deploy**. The build reads the database to prepare the ISR pages.
 4. **OAuth:** register the production callback URLs.
-   - GitHub: `https://YOUR-DOMAIN/api/auth/callback/github`. A GitHub OAuth app has one callback URL, so create a separate app for production.
-   - Google: `https://YOUR-DOMAIN/api/auth/callback/google`. One client can hold both the local and the production URL.
+   - GitHub: `https://YOUR-DOMAIN/api/auth/callback/github`. Add it as a second redirect URI on the same OAuth app.
+   - Google: `https://YOUR-DOMAIN/api/auth/callback/google`. Add it to the same client, next to the local URL.
 5. Redeploy after changing any environment variable.
 
 To make someone an admin, set `role` to `"admin"` on their document in Atlas. There is no way to do it through the site.

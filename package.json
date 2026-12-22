@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "node scripts/run.mjs next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "node scripts/test.mjs",
+    "test": "node scripts/run.mjs vitest run",
     "db:local": "tsx scripts/local-db.ts",
     "seed": "tsx --conditions=react-server --env-file=.env.local scripts/seed.ts"
   },
