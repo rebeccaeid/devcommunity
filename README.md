@@ -37,7 +37,7 @@ npm run dev                    # http://localhost:3000
 | Name | What it is |
 | --- | --- |
 | `MONGODB_URI` | Atlas connection string, including the database name |
-| `AUTH_SECRET` | Encrypts the session cookie. Generate one with `npx auth secret` |
+| `AUTH_SECRET` | Encrypts the session cookie. Generate one with `node -e "console.log(require('crypto').randomBytes(33).toString('base64'))"` |
 | `AUTH_GITHUB_ID`, `AUTH_GITHUB_SECRET` | GitHub OAuth app credentials |
 | `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET` | Google OAuth client credentials |
 
