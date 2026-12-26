@@ -2,7 +2,7 @@
 
 A platform where developers join communities, publish technical posts in Markdown, and find content by topic. Built as the TechTalks Full-Stack Bootcamp capstone.
 
-**Live site:** _add the Vercel URL here after deploying_
+**Live site:** [devcommunity-kappa.vercel.app](https://devcommunity-kappa.vercel.app)
 
 ## What it does
 
